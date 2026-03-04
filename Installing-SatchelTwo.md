@@ -1,3 +1,9 @@
+# Installing the CLI (CROSS-PLATFORM)
+
+Click here to see how to install the Cross-Platform CLI application.
+
+# Installing the GUI
+
 ## Windows
 
 ## MacOS
