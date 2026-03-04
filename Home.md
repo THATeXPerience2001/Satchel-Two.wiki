@@ -1,6 +1,6 @@
 # Welcome to the SatchelTwo Wiki!
 
-**If you came here to find out how to install, just click here!**
+[If you came here to install, just click here.](url)
 
 ## Contents
 
