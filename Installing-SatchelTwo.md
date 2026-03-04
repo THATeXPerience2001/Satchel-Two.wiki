@@ -1,6 +1,6 @@
 # Installing the CLI (CROSS-PLATFORM)
 
-Click here to see how to install the Cross-Platform CLI application.
+[Click here to see how to install the Cross-Platform CLI application.](url)
 
 # Installing the GUI
 
