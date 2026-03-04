@@ -23,12 +23,12 @@ To install the CLI, simply download the latest release from the release page and
 
 Simply extract the zip and place preferably in your documents. Open that folder and you should find a folder called "SatchelTwoCLI". Open that, and then either:
 
-Windows: Type cmd in the navigation bar of file explorer
-Linux and MacOS: Open the folder in terminal
+* Windows: Type cmd in the navigation bar of file explorer
+* Linux and MacOS: Open the folder in terminal
 
 And then run the command:
 
-Windows: "python init.py"
-Linux and MacOS: "python3 ./init.py"
+* Windows: "python init.py"
+* Linux and MacOS: "python3 ./init.py"
 
 And you're done!
