@@ -39,6 +39,6 @@ Chrome makes this much easier (I use Firefox hence it being at the top here) bec
 11. Copy everything inside the speech marks, including that equals symbol at the very end and save it somewhere memorable to be used in the future!
 12. Make sure to also copy the value in the "user_id" as that is your Student Token, save it with your API key.
 
-# Opera, Safari, DuckDuckGo, Edge, and other browsers
+## Opera, Safari, DuckDuckGo, Edge, and other browsers
 
 Currently, no guides have been written. Very few people actually use these browsers, and I will make guides if requested, but for now, please use either Chrome or Firefox.
