@@ -2,6 +2,8 @@
 
 This guide is for advanced users who would like to use some extended features of SatchelTwo by importing their token into the app. It's quite complicated to do, and the instructions are browser specific, so please follow the guide for your respective browser. With that out of the way, let's get right to it!
 
+**Please note that the Student Token and API Token are not the same! You need both for proper communication with the SatchelOne API**
+
 ## Firefox
 
 For Firefox, this is pretty simple. Well, to an extent.
@@ -35,3 +37,8 @@ Chrome makes this much easier (I use Firefox hence it being at the top here) bec
 9. Click on the arrow before it and also on the arrow that appears for the item you just made visible.
 10. If you see "smhw_token" followed by a bunch of letters and ending with an "=", you've found your API key!
 11. Copy everything inside the speech marks, including that equals symbol at the very end and save it somewhere memorable to be used in the future!
+12. Make sure to also copy the value in the "user_id" as that is your Student Token, save it with your API key.
+
+# Opera, Safari, DuckDuckGo, Edge, and other browsers
+
+Currently, no guides have been written. Very few people actually use these browsers, and I will make guides if requested, but for now, please use either Chrome or Firefox.
