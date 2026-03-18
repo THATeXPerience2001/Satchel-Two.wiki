@@ -22,4 +22,16 @@ For Firefox, this is pretty simple. Well, to an extent.
 
 ## Google Chrome / Chromium
 
-(Instructions coming soon as I do not use chrome and don't have it installed at the time of writing)
+Chrome makes this much easier (I use Firefox hence it being at the top here) because it's web developer menu is less cluttered.
+
+1. Open up Chrome and log into SatchelOne.
+2. Once on the landing page, press F12 and then F5. This will make sure everything is loaded correctly
+3. Find the "Application" Section on the top bar of the Web Developer UI (Nearest to the top of the screen)
+4. Now look for "Storage" in the side bar, and find "Local Storage".
+5. Click on the arrow before "Local Storage" to open the drop down.
+6. Locate the url www.satchelone.com and click on it (For me it's at the bottom of the list in "Local Storage")
+7. If you can see a key in the main pane that says "ember_simple_auth-session", you're on the right track!
+8. Look below there and there should be some text that says "{authenticated: {authenticator: "authenticator:impersonation",…}}"
+9. Click on the arrow before it and also on the arrow that appears for the item you just made visible.
+10. If you see "smhw_token" followed by a bunch of letters and ending with an "=", you've found your API key!
+11. Copy everything inside the speech marks, including that equals symbol at the very end and save it somewhere memorable to be used in the future!
