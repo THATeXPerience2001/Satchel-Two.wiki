@@ -30,7 +30,7 @@ Chrome makes this much easier (I use Firefox hence it being at the top here) bec
 4. Now look for "Storage" in the side bar, and find "Local Storage".
 5. Click on the arrow before "Local Storage" to open the drop down.
 6. Locate the url www.satchelone.com and click on it (For me it's at the bottom of the list in "Local Storage")
-7. If you can see a key in the main pane that says "ember_simple_auth-session", you're on the right track!
+7. If you can see a key in the main pane that says "ember_simple_auth-session", click it and some text should appear below.
 8. Look below there and there should be some text that says "{authenticated: {authenticator: "authenticator:impersonation",…}}"
 9. Click on the arrow before it and also on the arrow that appears for the item you just made visible.
 10. If you see "smhw_token" followed by a bunch of letters and ending with an "=", you've found your API key!
