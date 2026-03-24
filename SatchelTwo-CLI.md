@@ -4,7 +4,7 @@ SatchelTwo CLI is the original command-line style version of SatchelTwo. It is c
 
 ## Installing the CLI
 
-To install the CLI, simply download the latest release from the release page and run the installer as Administrator if you are on Windows and as Sudo on Linux and MacOS. All the dependencies SHOULD be automatically downloaded, and if they aren't, here they are below if you want to install them manually.
+To install the CLI, simply download the latest release from the release page. Sadly the libraries need to be installed manually, I'm working on a script to install the CLI automatically, but this will come at a later date.
 
 * icalendar
 * csv
@@ -15,9 +15,12 @@ To install the CLI, simply download the latest release from the release page and
 * datetime
 * webbrowser
 * time
+* datetime
 * pandas
 * requests
 * pathlib
+* base64
+* subprocess
 
 ## Running the CLI
 
