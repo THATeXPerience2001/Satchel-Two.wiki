@@ -1,4 +1,4 @@
-# Token Setup for SatchelTwo (BETA)
+# Token Setup for SatchelTwo
 
 **REQUIRES VERSION 1.1 OR LATER**
 
