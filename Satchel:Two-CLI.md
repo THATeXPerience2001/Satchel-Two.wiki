@@ -1,6 +1,6 @@
-## About SatchelTwo CLI
+## About Satchel:Two CLI
 
-SatchelTwo CLI is the original command-line style version of SatchelTwo. It is completely cross compatible as long as you have the correct dependencies installed. Documentation will be available soon. See below for how to install.
+Satchel:Two CLI is the original command-line style version of Satchel:Two. It is completely cross compatible as long as you have the correct dependencies installed. Documentation will be available soon. See below for how to install.
 
 ## Installing the CLI
 
