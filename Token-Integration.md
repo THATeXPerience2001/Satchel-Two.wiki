@@ -1,4 +1,4 @@
-# Token Setup for SatchelTwo
+# Token Setup for Satchel:Two
 
 **REQUIRES VERSION 1.1 OR LATER**
 
@@ -7,7 +7,7 @@ Previously, the Token Setup guide was very complex and required some understandi
 This _should_ work for ALL DESKTOP BROWSERS that let you copy a url of a button. Remember this is intended to be a **desktop** app so it may be more difficult on a mobile browser.
 
 1. Open your desktop browser of choice.
-2. Log in to SatchelOne and go to your To-Do list.
+2. Log in to Satchel:One and go to your To-Do list.
 <img width="1512" height="770" alt="Screenshot 2026-03-23 at 2 36 04 pm" src="https://github.com/user-attachments/assets/ce2fe48b-8228-443a-a84f-51724735f53d" />
 
 3. Click on ANY upcoming assignment to view it's info.
