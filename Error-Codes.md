@@ -17,3 +17,7 @@ This will only show up if the program encounters a critical error that cannot be
 ### CODE = FOOLISHNESS
 
 Your print homework URL you used at login is either invalid or corrupted. Make sure you’re putting the correct thing in at login. Follow the guide if necessary.
+
+### CODE = SILLY
+
+You didn't actually put anything in the log in box. You truly are silly.
