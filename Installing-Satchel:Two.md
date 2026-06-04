@@ -23,4 +23,4 @@ Next, move on to the log in section: [Logging In](https://github.com/THATeXPerie
 
 # Installing the CLI (CROSS-PLATFORM)
 
-[Click here to see how to install the Cross-Platform CLI application.](https://github.com/THATeXPerience2001/SatchelTwo/wiki/SatchelTwo-CLI#installing-the-cli)
+[Click here to see how to install the Cross-Platform CLI application.](https://github.com/THATeXPerience2001/Satchel-Two/wiki/SatchelTwo-CLI#installing-the-cli)
