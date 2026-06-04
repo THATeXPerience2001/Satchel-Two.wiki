@@ -21,6 +21,6 @@ Linux support is fully functional, however I still need to figure out how I'm go
 
 Next, move on to the log in section: [Logging In](https://github.com/THATeXPerience2001/Satchel-Two/wiki/Logging-In-to-Satchel:Two)
 
-# Installing the CLI (CROSS-PLATFORM)
+# Installing the CLI (DEPRECATED)
 
-[Click here to see how to install the Cross-Platform CLI application.](https://github.com/THATeXPerience2001/Satchel-Two/wiki/SatchelTwo-CLI#installing-the-cli)
+[Click here to see how to install the Cross-Platform CLI application.](https://github.com/THATeXPerience2001/Satchel-Two/wiki/Satchel:Two-CLI)
