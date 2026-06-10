@@ -13,7 +13,7 @@ Next, move on to the log in section: [Logging In](https://github.com/THATeXPerie
 
 ## Linux
 
-Linux support is fully functional, however I still need to figure out how I'm going to bundle it as a proper installer. For now, the Linux release will just be a .zip file that you'll need to extract to your documents folder (~/Documents/).
+Linux support is fully functional, however I still need to figure out how I'm going to bundle it as a proper installer. For now, the Linux release will just be a .zip file that you'll need to extract to your documents folder (~/Documents/). **If you already have Python installed, please make sure you have TKinter installed as a system package (python3-tk)!**
 
 - PRE-INSTALLER (You may have to "save page as" for it to download): [CLICK HERE](https://github.com/THATeXPerience2001/Satchel-Two/raw/refs/heads/main/Install/preinstaller.py)
 
