@@ -6,4 +6,4 @@ The dev branch for Satchel:Two does not contain any newer versions than the main
 
 Homeworklib is the next edition to Satchel:Two's library files, offering the ability to pull homework information from the Satchel:One API without using the slow PDF downloads. This feature is due to be implemented in the first full release (v1.0) which does not have a confirmed release date. It uses the same scraping system as Infolib and Fetchlib and returns homework info as an array.
 
-UPDATE 17/06/26: No description is returned due to a work in progress effort to strip the unnecessary HTML formatting from the text before forwarding. 
+~~UPDATE 17/06/26: No description is returned due to a work in progress effort to strip the unnecessary HTML formatting from the text before forwarding.~~
