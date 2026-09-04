@@ -4,7 +4,7 @@
 | --- | --- | --- | --- | --- |
 | Windows 11 | Release Candidate 2 | 3.14.2 | SUPPORTED | |
 | Windows 10 | Release Candidate 2 | 3.14.2 | SUPPORTED | |
-| Windows 8.1 / 8 | Release Candidate 2 | 3.8.10 | SUPPORTED | May encounter some issues due to flaky legacy support currently |
+| Windows 8.1 / 8 | Release Candidate 2 | 3.8.10 | PARTIAL SUPPORT | May encounter some issues due to flaky legacy support currently |
 | Windows 7 | Release Candidate 2 | 3.8.10 | PARTIAL SUPPORT | May encounter some issues due to flaky legacy support currently |
 | MacOS Golden Gate | Release Candidate 2 | 3.14.7 | SUPPORTED | Source was written on MacOS and supports it best |
 | MacOS Tahoe ARM | Release Candidate 2 | 3.14.2 | SUPPORTED | |
