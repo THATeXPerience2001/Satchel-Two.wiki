@@ -2,7 +2,7 @@
 
 ## Windows and MacOS
 
-To install the GUI, you must first make sure you have the correct Python version installed, anything newer than 3.13.5 (or 3.8.10 on compatibility) will work just fine. Once that's done, download the Pre-Installer from below. This will install all the libraries and modules needed for Satchel:Two GUI and download the latest release from GitHub for your respective operating system.
+To install the GUI, you must first make sure you have the correct Python version installed, anything newer than 3.13.5 and older than 3.14.3 (or 3.8.10 on compatibility) will work just fine. Once that's done, download the Pre-Installer from below. This will install all the libraries and modules needed for Satchel:Two GUI and download the latest release from GitHub for your respective operating system.
 
 Note that The compatibility installer is ONLY intended for legacy systems on Windows 10 or older that support Python 3.8.10 (aka 8.1, 8 and 7).
 
