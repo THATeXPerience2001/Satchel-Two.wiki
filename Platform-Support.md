@@ -8,12 +8,13 @@
 | Windows 7 | 1.0 - Suitcase | 3.8.10 | PARTIAL SUPPORT | May encounter some issues due to flaky legacy support currently |
 | Windows Vista | 1.0 - Suitcase | 3.8.10 | PARTIAL SUPPORT | Flaky legacy support again |
 | Windows XP 64-Bit | 1.0 - Suitcase | 3.8.10 | PARTIAL SUPPORT | Needs OneCoreAPI to run Python 3.8.10 but works |
-| MacOS Golden Gate | 1.0 - Suitcase | 3.14.2 | SUPPORTED | Source was written on MacOS and supports it best |
+| MacOS Golden Gate | 1.0b - Suitcase | 3.14.2 | SUPPORTED | Source was written on MacOS and supports it best |
 | MacOS Tahoe ARM | Release Candidate 2 | 3.14.2 | SUPPORTED | |
 | MacOS Ventura x86 | Release Candidate 2 | 3.14.2 | SUPPORTED | |
 | Debian 13 Forky | Release Candidate 2 | 3.13.5 | SUPPORTED | TKinter needs to be installed via `sudo apt install python3-tkinter` |
 | Fedora 44 | Release Candidate 2 | 3.14.2 | PARTIAL SUPPORT | Has some issues with packages installed by DNF instead of PIP |
 | Linux Mint | | | UNTESTED | Should work fine, that's just Mint for you. |
+| Pop!_OS 24.04 LTS | 1.0b - Suitcase | 3.14.2 | SUPPORTED | |
 | Raspberry Pi OS | Release Candidate 2 | 3.13.5 | SUPPORTED | Wait... RPiOS is Debain-based? Always has been. |
 | Arch based Distros | | | UNTESTED | I've never used Arch and haven't had the patience to install it for testing |
 
