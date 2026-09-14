@@ -2,7 +2,7 @@
 
 | Platform | Satchel:Two Version | Python Version | Status | Extra Notes |
 | --- | --- | --- | --- | --- |
-| Windows 11 | 1.0 - Suitcase | 3.14.2 | SUPPORTED | |
+| Windows 11 | 1.0b - Suitcase | 3.14.2 | SUPPORTED | |
 | Windows 10 | Release Candidate 2 | 3.14.2 | SUPPORTED | |
 | Windows 8.1 / 8 | Release Candidate 2 | 3.8.10 | PARTIAL SUPPORT | May encounter some issues due to flaky legacy support currently |
 | Windows 7 | 1.0 - Suitcase | 3.8.10 | PARTIAL SUPPORT | May encounter some issues due to flaky legacy support currently |
