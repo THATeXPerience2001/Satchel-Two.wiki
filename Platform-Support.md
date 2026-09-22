@@ -1,5 +1,7 @@
 # Platform support table
 
+Some platforms may not be tested with the latest version yet. Please wait until this table gets updated or make a compatibility report on the Issues page.
+
 | Platform | Satchel:Two Version | Python Version | Status | Extra Notes |
 | --- | --- | --- | --- | --- |
 | Windows 11 | 1.0b - Suitcase | 3.14.2 | SUPPORTED | |
