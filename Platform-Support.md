@@ -12,7 +12,8 @@
 | MacOS Tahoe ARM | Release Candidate 2 | 3.14.2 | SUPPORTED | |
 | MacOS Ventura x86 | Release Candidate 2 | 3.14.2 | SUPPORTED | |
 | Debian 13 Forky | Release Candidate 2 | 3.13.5 | SUPPORTED | TKinter needs to be installed via `sudo apt install python3-tkinter` |
-| Fedora 44 | Release Candidate 2 | 3.14.2 | PARTIAL SUPPORT | Has some issues with packages installed by DNF instead of PIP |
+| Fedora 44 | Release Candidate 2 | 3.14.2 | PARTIAL SUPPORT | Pillow and TKinter need to be installed using DNF |
+| Asahi Linux (Fedora) | 1.0b - Suitcase | 3.14.2 | SUPPORTED | Pillow and Tkinter need to be installed using DNF |
 | Linux Mint | | | UNTESTED | Should work fine, that's just Mint for you. |
 | Pop!_OS 24.04 LTS | 1.0b - Suitcase | 3.14.2 | SUPPORTED | |
 | Raspberry Pi OS | Release Candidate 2 | 3.13.5 | SUPPORTED | Wait... RPiOS is Debain-based? Always has been. |
