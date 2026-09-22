@@ -1,10 +1,10 @@
 ## About Satchel:Two CLI
 
-Satchel:Two CLI is the original command-line style version of Satchel:Two. It is now deprecated as of the release of RC1 for the GUI and is no longer maintained. However, it still functions and will be still supported.
+Satchel:Two CLI is the original command-line style version of Satchel:Two. It is now deprecated in favor of the GUI and is no longer maintained. However, it still functions and will be still supported.
 
 ## Installing the CLI
 
-To install the CLI, simply download the latest release of the new app from the release page. Sadly the libraries need to be installed manually, I'm working on a script to install the CLI automatically, but this will come at a later date.
+To install the CLI, simply download the latest release of the new app from the release page. Sadly the libraries need to be installed manually. I do not provide an automatic installer for deprecated software.
 
 * icalendar
 * csv
