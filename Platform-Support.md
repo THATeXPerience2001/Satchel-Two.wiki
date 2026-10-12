@@ -1,6 +1,6 @@
 # Platform support table
 
-Some platforms may not be tested with the latest version yet. Please wait until this table gets updated or make a compatibility report on the Issues page.
+Some platforms may not be tested with the latest version yet. Please wait until this table gets updated or make a compatibility report on the Issues page. The corresponding Satchel:Two version will be updated once it has been tested. Most compatibility assessments are done on a fresh install of the OS with the exception of when it's unfeasible for me to do. 
 
 | Platform | Satchel:Two Version | Python Version | Status | Extra Notes |
 | --- | --- | --- | --- | --- |
