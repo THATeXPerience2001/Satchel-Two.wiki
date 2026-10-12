@@ -2,7 +2,7 @@
 
 ## Windows and MacOS
 
-To install the GUI, you must first make sure you have the correct Python version installed, anything newer than 3.13.5 and older than 3.14.3 (or 3.8.10 on compatibility) will work just fine. Once that's done, download the Pre-Installer from below. This will install all the libraries and modules needed for Satchel:Two GUI and download the latest release from GitHub for your respective operating system.
+To install the GUI, you must first make sure you have the correct Python version installed, anything newer than 3.13.5 and older than 3.14.5 (or 3.8.10 on compatibility) will work just fine. Once that's done, download the Pre-Installer from below. This will install all the libraries and modules needed for Satchel:Two GUI and download the latest release from GitHub for your respective operating system.
 
 Note that The compatibility installer is ONLY intended for legacy systems on Windows 10 or older that support Python 3.8.10 (aka 8.1, 8 and 7).
 
@@ -16,7 +16,7 @@ Next, move on to the log in section: [Logging In](https://github.com/THATeXPerie
 
 ## Linux
 
-Linux support is fully functional, however I still need to figure out how I'm going to bundle it as a proper installer. For now, the Linux release will just be a .zip file that you'll need to extract to your documents folder (~/Documents/). **If you already have Python installed, please make sure you have TKinter installed as a system package (python3-tk)!**
+Linux support is fully functional, however I still need to figure out how I'm going to bundle it as a proper installer. For now, the Linux release will just be a .zip file that you'll need to extract to your documents folder (~/Documents/). **If you already have Python installed, please make sure you have TKinter installed as a system package using your package manager, such as apt, dnf, pkg, ect.**
 
 - PRE-INSTALLER: [Download here!](https://github.com/THATeXPerience2001/Satchel-Two/releases/latest/download/preinstaller.py)
 
