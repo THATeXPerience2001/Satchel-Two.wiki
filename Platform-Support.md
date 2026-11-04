@@ -14,12 +14,16 @@ Some platforms may not be tested with the latest version yet. Please wait until 
 | MacOS Tahoe ARM | 1.1a - Backpack | 3.14.2 | SUPPORTED | |
 | MacOS Ventura x86 | 1.1a - Backpack | 3.14.2 | SUPPORTED | |
 | Debian 13 Trixie | 1.1a - Backpack | 3.13.5 | SUPPORTED | TKinter needs to be installed via `sudo apt install python3-tkinter` |
-| Fedora 44 | 1.1a - Backpack | 3.14.2 | PARTIAL SUPPORT | Pillow and TKinter need to be installed using DNF |
+| Fedora 45 | 1.1a - Backpack | 3.14.2 | PARTIAL SUPPORT | See notes below for package requirements |
 | Asahi Linux (Fedora) | 1.1a - Backpack | 3.14.2 | SUPPORTED | Pillow and Tkinter need to be installed using DNF |
 | Linux Mint | | | UNTESTED | Should work fine, that's just Mint for you. |
 | Pop!_OS 24.04 LTS | 1.0b - Suitcase | 3.14.2 | SUPPORTED | |
 | Raspberry Pi OS | 1.1a - Backpack | 3.13.5 | SUPPORTED | Wait... RPiOS is Debain-based? Always has been. |
 | Arch based Distros | | | UNTESTED | I've never used Arch and haven't had the patience to install it for testing |
+
+# RHEL, Fedora, CentOS and Rocky Linux
+Any Red-Hat based distro needs to have Tkinter and Pillow installed via DNF:
+sudo dnf install python3-tk python3-pillow python3-pillow-tk
 
 # Legacy support
 Legacy support is intended for older Windows systems running Python 3.8.10, such as Windows 7 and Vista. For Windows XP, only 64-Bit is supported as it is NECESSARY for library support. Continuing, OneCoreAPI is required on XPx64 to get Python 3.8.10 working as Python 3.4 cannot run the required libraries. 
