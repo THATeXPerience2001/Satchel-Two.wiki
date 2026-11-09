@@ -26,4 +26,4 @@ Any Red-Hat based distro needs to have Tkinter and Pillow installed via DNF:
 sudo dnf install python3-tk python3-pillow python3-pillow-tk
 
 # Legacy support
-Legacy support is intended for older Windows systems running Python 3.8.10, such as Windows 7 and Vista. For Windows XP, only 64-Bit is supported as it is NECESSARY for library support. Continuing, OneCoreAPI is required on XPx64 to get Python 3.8.10 working as Python 3.4 cannot run the required libraries. 
+Legacy support is intended for older Windows systems running Python 3.8.10, such as Windows 7 and Vista and supports Backpack at the LATEST (Future releases require Python 3.10 or newer). For Windows XP, only 64-Bit is supported as it is NECESSARY for library support. Continuing, OneCoreAPI is required on XPx64 to get Python 3.8.10 working as Python 3.4 cannot run the required libraries. 
