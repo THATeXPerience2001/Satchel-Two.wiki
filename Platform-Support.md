@@ -21,6 +21,20 @@ Some platforms may not be tested with the latest version yet. Please wait until 
 | Raspberry Pi OS | 1.1a - Backpack | 3.13.5 | SUPPORTED | Wait... RPiOS is Debain-based? Always has been. |
 | Arch based Distros | | | UNTESTED | I've never used Arch and haven't had the patience to install it for testing |
 
+# Processor support
+
+| Processor name | Architecture | Release year | Compatibility |
+| --- | --- | --- | --- |
+| Apple M2 Pro | ARMv8.6-A | 2023 | Fully Compatible |
+| Apple M4 | ARMv9.2-A | 2024 | Fully Compatible |
+| Intel Core i5-1145G7 | x86_64 (Tiger Lake) | 2021 | Fully Compatible |
+| Intel Core i7-8700K | x86_64 (Coffee Lake) | 2017 | Fully Compatible |
+| Intel Core i5-560M | x86_64 (Nehalem/Arundale) | 2010 | Legacy Support |
+| Intel Core 2 Duo P8600 | x86_64 (Penryn) | 2008 | Legacy Support |
+| nVidia Tegra X1 | ARMv8-A | 2015 | Fully Compatible |
+| IBM "Espresso" | PPC | 2012 | Support in progress |
+
+
 # RHEL, Fedora, CentOS and Rocky Linux
 Any Red-Hat based distro needs to have Tkinter and Pillow installed via DNF:
 sudo dnf install python3-tk python3-pillow python3-pillow-tk
