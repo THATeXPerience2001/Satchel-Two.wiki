@@ -11,7 +11,7 @@ Note that The compatibility installer is ONLY intended for legacy WINDOWS system
 - PRE-INSTALLER (Python 3.13.5+): [Download here!](https://github.com/THATeXPerience2001/Satchel-Two/releases/latest/download/preinstaller.py)
 - PRE-INSTALLER (Python 3.8.10): [Download here!](https://github.com/THATeXPerience2001/Satchel-Two/releases/latest/download/preinstaller-compat.py)
 
-- Windows (x86-64 aka AMD64) : "SatchelTwoWin64.exe"
+- Windows (x86-64) : "SatchelTwoWin64.exe"
 - MacOS (x86-64 and ARM64) : "SatchelTwoMacOS.pkg"
 
 Next, move on to the log in section: [Logging In](https://github.com/THATeXPerience2001/Satchel-Two/wiki/Logging-In-to-Satchel:Two)
@@ -22,7 +22,7 @@ Linux support is fully functional, however I still need to figure out how I'm go
 
 - PRE-INSTALLER: [Download here!](https://github.com/THATeXPerience2001/Satchel-Two/releases/latest/download/preinstaller.py)
 
-- Linux (x86-64 aka AMD64) : "SatchelTwoLinux.zip"
+- Linux (x86-64 and ARM64) : "SatchelTwoLinux.zip"
 
 Next, move on to the log in section: [Logging In](https://github.com/THATeXPerience2001/Satchel-Two/wiki/Logging-In-to-Satchel:Two)
 
