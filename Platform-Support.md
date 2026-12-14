@@ -4,17 +4,17 @@ Some platforms may not be tested with the latest version yet. Please wait until 
 
 | Platform | Satchel:Two Version | Python Version | Status | Extra Notes |
 | --- | --- | --- | --- | --- |
-| Windows 11 | 1.1a - Backpack | 3.14.4 | SUPPORTED | |
+| Windows 11 | 1.2a - Bucket | 3.15.3 | SUPPORTED | |
 | Windows 10 | 1.1a - Backpack | 3.14.4 | SUPPORTED | |
-| Windows 8.1 / 8 | 1.1a - Backpack | 3.8.10 | PARTIAL SUPPORT | May encounter some issues due to flaky legacy support currently |
-| Windows 7 | 1.1a - Backpack | 3.8.10 | PARTIAL SUPPORT | May encounter some issues due to flaky legacy support currently |
-| Windows Vista | 1.1a - Backpack | 3.8.10 | PARTIAL SUPPORT | Flaky legacy support again |
-| Windows XP 64-Bit | 1.1a - Backpack | 3.8.10 | PARTIAL SUPPORT | Needs OneCoreAPI to run Python 3.8.10 but works |
-| MacOS Golden Gate | 1.1a - Backpack | 3.14.2 | SUPPORTED | Source was written on MacOS and supports it best |
+| Windows 8.1 / 8 | 1.1a - Backpack | 3.8.10 | SUPPORTED | May encounter some issues due to flaky legacy support currently |
+| Windows 7 | 1.1a - Backpack | 3.8.10 | LEGACY SUPPORT | May encounter some issues due to flaky legacy support currently |
+| Windows Vista | 1.1a - Backpack | 3.8.10 | LEGACY SUPPORT | Flaky legacy support again |
+| Windows XP 64-Bit | 1.1a - Backpack | 3.8.10 | LEGACY SUPPORT | Needs OneCoreAPI to run Python 3.8.10 but works |
+| MacOS Golden Gate | 1.1a - Backpack | 3.15.2 | SUPPORTED | Source was written on MacOS and supports it best |
 | MacOS Tahoe ARM | 1.1a - Backpack | 3.14.2 | SUPPORTED | |
 | MacOS Ventura x86 | 1.1a - Backpack | 3.14.2 | SUPPORTED | |
 | Debian 13 Trixie | 1.1a - Backpack | 3.13.5 | SUPPORTED | TKinter needs to be installed via `sudo apt install python3-tkinter` |
-| Fedora 45 | 1.1a - Backpack | 3.14.2 | PARTIAL SUPPORT | See notes below for package requirements |
+| Fedora 45 | 1.2a - Bucket | 3.15.3 | PARTIAL SUPPORT | See notes below for package requirements |
 | Asahi Linux (Fedora) | 1.1a - Backpack | 3.14.2 | SUPPORTED | Pillow and Tkinter need to be installed using DNF |
 | Linux Mint | | | UNTESTED | Should work fine, that's just Mint for you. |
 | Pop!_OS 24.04 LTS | 1.0b - Suitcase | 3.14.2 | SUPPORTED | |
