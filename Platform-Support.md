@@ -21,7 +21,7 @@ Some platforms may not be tested with the latest version yet. Please wait until 
 | Raspberry Pi OS | 1.1a - Backpack | 3.13.5 | SUPPORTED | Wait... RPiOS is Debain-based? Always has been. |
 | Arch based Distros | | | UNTESTED | I've never used Arch and haven't had the patience to install it for testing |
 
-# Processor support
+# Processors known to work
 
 | Processor name | Architecture | Release year | Compatibility |
 | --- | --- | --- | --- |
@@ -30,15 +30,18 @@ Some platforms may not be tested with the latest version yet. Please wait until 
 | Intel Core i5-1145G7 | x86_64 (Tiger Lake) | 2021 | Fully Compatible |
 | Intel Core i7-8700K | x86_64 (Coffee Lake) | 2017 | Fully Compatible |
 | Intel Core i5-560M | x86_64 (Nehalem/Arundale) | 2010 | Legacy Support |
+| Intel Core i3-10100 | x86_64 (Comet Lake) | 2020 | Fully Compatible |
 | Intel Core 2 Duo P8600 | x86_64 (Penryn) | 2008 | Legacy Support |
 | nVidia Tegra X1 | ARMv8-A | 2015 | Fully Compatible |
 | IBM "Espresso" | PPC | 2012 | Support in progress |
 
-# MacOS and Retina displays
+# DPI Scaling Issues
 
 Due to unexplainable reasons (I have consulted both Pillow and TkinterWeb's dev teams), Images and the HTML viewer will display at half resolution on a retina display, leaving some texture filtering-like artifacts on images and an unsharp HTML font. I have no idea why this happens, most likely due to how TKinter and it's derivatives handle resolution scaling, but I can't fix the issue myself. On Non-Retina displays, everything works just fine. Here's an image below to demonstrate (Far left: Tk, Middle left: CTk, Middle right: C2k, Far right: GIMP)
 
 <img width="527" height="121" alt="Screenshot 2026-12-09 at 1 12 19 pm" src="https://github.com/user-attachments/assets/87e90f3b-d025-4009-9c36-5217e6fc5224" />
+
+Furthermore, on Windows, DPI Scaling is off by default. When enabled, the images used will degrade in quality just like MacOS Retina displays, and the homework viewer will be off center. This is more of a TkinterWeb issue, and I will get round to checking with their team on this issue at some point.
 
 # RHEL, Fedora, CentOS and Rocky Linux
 Any Red-Hat based distro needs to have Tkinter and Pillow installed via DNF:
